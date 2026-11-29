@@ -10,7 +10,7 @@ public class CorsConfig implements WebMvcConfigurer {
 
     private final String[] allowedOrigins;
 
-    public CorsConfig(@Value("${app.cors.allowed-origins:http://https://edusteam-frontend.onrender.com}") String[] allowedOrigins) {
+    public CorsConfig(@Value("${app.cors.allowed-origins:https://edusteam-frontend.onrender.com,http://localhost:4200}") String[] allowedOrigins) {
         this.allowedOrigins = allowedOrigins;
     }
 
